@@ -4,14 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mis Tareas</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Lista de Tareas</h1>
 
-    <!-- Mensaje de bienvenida temporal (solo una vez por sesión) -->
-    <div id="bienvenida" class="mensaje"></div>
+  <!-- Contenedor principal estructurado para centrar la aplicación -->
+  <div class="container">
+    
+    <header>
+      <h1>Lista de Tareas</h1>
+    </header>
 
     <!-- Formulario para agregar tarea -->
     <div class="formulario">
@@ -26,10 +28,11 @@
       <button data-filtro="completadas">Completadas</button>
     </div>
 
-    <!-- Lista de tareas -->
+    <!-- Lista de tareas dinámica -->
     <ul id="listaTareas"></ul>
+
   </div>
 
-  <script src="/Module JS/Actividades_JS/Workspace/assets/js/script.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
